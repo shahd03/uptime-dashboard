@@ -1,0 +1,27 @@
+{
+  "name": "uptime-dashboard",
+  "version": "1.0.0",
+  "description": "Uptime monitoring dashboard voor studentenprojecten",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seed.js"
+    "build": "mkdir -p data && npm install"
+
+  },
+  "keywords": ["uptime", "monitoring", "dashboard"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cron": "^3.1.6",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
